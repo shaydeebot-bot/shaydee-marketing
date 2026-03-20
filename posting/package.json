@@ -1,0 +1,19 @@
+{
+  "name": "shaydee-posting",
+  "version": "1.0.0",
+  "description": "Auto-posting infrastructure for Shaydee Marketing",
+  "private": true,
+  "scripts": {
+    "post": "node post.js",
+    "post:dry": "node post.js --dry-run",
+    "post:twitter": "node post.js --platform twitter",
+    "post:reddit": "node post.js --platform reddit",
+    "post:linkedin": "node post.js --platform linkedin"
+  },
+  "dependencies": {
+    "twitter-api-v2": "^1.17.0",
+    "snoowrap": "^1.23.0",
+    "playwright": "^1.49.0",
+    "dotenv": "^16.4.0"
+  }
+}

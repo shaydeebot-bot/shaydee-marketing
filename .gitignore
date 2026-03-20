@@ -1,0 +1,15 @@
+node_modules
+.next
+.env
+.env.local
+agency-agents/
+marketingskills/
+dashboard/node_modules/
+dashboard/.next/
+dashboard/.env.local
+*.output
+.linkedin-browser-state/
+posting/node_modules/
+screenshots/
+dashboard-preview.png
+dashboard-live.png
